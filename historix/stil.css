@@ -1,0 +1,17 @@
+:root { --bg: #EFE6D2; --kart: #F7F1E3; --cizgi: #CDBB98; --metin: #3B2A1A; --metin2: #6A563F; --kirmizi: #8E2A1F; --altin: #C99A3E; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--metin); font: 16px/1.6 Georgia, "Times New Roman", serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+h1 { font-size: 30px; margin: 0; }
+h2 { font-size: 21px; margin: 32px 0 8px; color: var(--kirmizi); }
+h3 { font-size: 17px; margin: 20px 0 4px; }
+.alt { color: var(--metin2); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--kirmizi); }
+nav.diller { display: flex; gap: 8px; margin: 16px 0 24px; flex-wrap: wrap; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+nav.diller a { padding: 6px 12px; border: 1px solid var(--cizgi); border-radius: 999px; text-decoration: none; color: var(--metin); background: var(--kart); }
+.kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 10px; padding: 18px 20px; margin: 16px 0; }
+.dugme { display: inline-block; background: var(--kirmizi); color: #F7F1E3; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+section { scroll-margin-top: 16px; border-top: 1px solid var(--cizgi); margin-top: 24px; }
+footer { margin-top: 48px; color: var(--metin2); font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
