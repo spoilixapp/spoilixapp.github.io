@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoilix'i indir</title>
+<meta name="description" content="İzlediğin dizileri ve filmleri ne kadar hatırlıyorsun? Spoilix iPhone için ücretsiz.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="stil.css">
+<style>
+  .indir { text-align: center; padding-top: 24px; }
+  .indir img { width: 112px; height: 112px; border-radius: 25px; }
+  .indir h1 { font-size: 30px; line-height: 1.2; margin: 20px 0 10px; }
+  .indir .dugme { display: block; font-size: 20px; padding: 18px; margin: 24px 0 10px; }
+</style>
+</head>
+<body>
+<main class="indir">
+  <img src="icon.png" alt="Spoilix">
+  <h1>İzlediysen kanıtla!</h1>
+  <p>Dizi ve film bilgi yarışması. Her tur 10 soru, süre işliyor. Kare bulmacalar ve günün meydan okuması da içinde.</p>
+  <a id="indir" class="dugme" href="https://apps.apple.com/app/id6841145142">App Store'dan ücretsiz indir</a>
+  <p>iPhone için. Uygulamada reklam vardır.</p>
+  <footer>
+    <a href="gizlilik.html#tr">Gizlilik politikası</a> · <a href="destek.html#tr">Destek</a><br>
+    Spoilix resmî olmayan bir hayran oyunudur; hiçbir yapım şirketi veya hak sahibiyle bağlantısı yoktur.
+  </footer>
+</main>
+<script>
+  // Reklamdaki ?v=1 / ?v=2, indirmeyi App Store Connect'te doğru videoya yazdırır.
+  var v = new URLSearchParams(location.search).get('v');
+  if (v === '1' || v === '2') {
+    document.getElementById('indir').href =
+      'https://apps.apple.com/app/apple-store/id6841145142?pt=129902103&ct=ig-video' + v + '&mt=8';
+  }
+</script>
+</body>
+</html>
